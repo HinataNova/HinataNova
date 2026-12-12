@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Fetch pinned repos (exclude profile/pages, sort by stars desc then pushedAt desc)
         env:
@@ -59,7 +59,10 @@ jobs:
           with urllib.request.urlopen(req, timeout=20) as resp:
               data = json.loads(resp.read().decode("utf-8"))
 
-          nodes = data.get("data", {}).get("user", {}).get("pinnedItems", {}).get("nodes", [])
+          if data.get("errors"):
+              raise SystemExit(f"GitHub GraphQL error: {data['errors']}")
+
+          nodes = (((data.get("data") or {}).get("user") or {}).get("pinnedItems") or {}).get("nodes") or []
           repos = [
               r for r in nodes
               if r and not r.get("isPrivate") and r.get("name", "").lower() not in excluded
