@@ -5,7 +5,7 @@
 
 <br />
 
-<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/folders-v9-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/folders-v9-light.svg" /><img src="./assets/folders-v9-dark.svg" alt="Featured Projects — Pole, Singularity, SingularityBench" width="100%" /></picture></a>
+<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/folders-v11-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/folders-v11-light.svg" /><img src="./assets/folders-v11-dark.svg" alt="Featured Projects — Pole and Singularity" width="100%" /></picture></a>
 
 <br />
 
