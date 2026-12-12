@@ -1,49 +1,14 @@
 <div align="center">
 
-<a href="#_">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=8" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=8" />
-    <img src="./assets/hero-dark.svg?v=8" alt="HinataNova — About Me" width="100%" />
-  </picture>
-</a>
+<!-- Unified Hero Card (Seamless top + embedded bottom status bubble & Contact Me button) -->
+<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-top-v9-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-top-v9-light.svg" /><img src="./assets/hero-top-v9-dark.svg" alt="HinataNova — About Me" width="100%" /></picture></a><a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-bl-v9-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-bl-v9-light.svg" /><img src="./assets/hero-bl-v9-dark.svg" alt="Open to Work — ethanpasu@gmail.com" width="77.27%" /></picture></a><a href="mailto:ethanpasu@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-br-v9-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-br-v9-light.svg" /><img src="./assets/hero-br-v9-dark.svg" alt="Contact Me" width="22.73%" /></picture></a>
 
 <br />
 
-<a href="#_">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/status-bubble-dark.svg?v=8" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/status-bubble-light.svg?v=8" />
-    <img src="./assets/status-bubble-dark.svg?v=8" alt="Open to Work · ethanpasu@gmail.com" height="44" />
-  </picture>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:ethanpasu@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-btn-dark.svg?v=8" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/contact-btn-light.svg?v=8" />
-    <img src="./assets/contact-btn-dark.svg?v=8" alt="Contact Me" height="44" />
-  </picture>
-</a>
-
-<br /><br />
-
-<a href="#_">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/folders-dark.svg?v=8" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/folders-light.svg?v=8" />
-    <img src="./assets/folders-dark.svg?v=8" alt="Projects — Pole, Singularity, SingularityBench" width="100%" />
-  </picture>
-</a>
+<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/folders-v9-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/folders-v9-light.svg" /><img src="./assets/folders-v9-dark.svg" alt="Featured Projects — Pole, Singularity, SingularityBench" width="100%" /></picture></a>
 
 <br />
 
-<a href="#_">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=8" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=8" />
-    <img src="./assets/stack-dark.svg?v=8" alt="Tech Stack" width="100%" />
-  </picture>
-</a>
+<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v9-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-v9-light.svg" /><img src="./assets/stack-v9-dark.svg" alt="Tech Stack" width="100%" /></picture></a>
 
 </div>
