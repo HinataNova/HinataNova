@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-label="HinataNova — AI Agent &amp; Systems Engineer">
+  <defs>
+    <linearGradient id="bg-stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#101012"/>
+    </linearGradient>
+    <linearGradient id="card-surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1E22"/>
+      <stop offset="100%" stop-color="#17171A"/>
+    </linearGradient>
+    <linearGradient id="top-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#C4EC24" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="lime-ambient" cx="85%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#C4EC24" stop-opacity="0.11"/>
+      <stop offset="65%" stop-color="#C4EC24" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#C4EC24" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.82); }
+      }
+      @keyframes sweepBar {
+        0% { transform: translateX(-140px); opacity: 0; }
+        25% { opacity: 0.55; }
+        75% { opacity: 0.55; }
+        100% { transform: translateX(880px); opacity: 0; }
+      }
+      .live-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+      .sheen-sweep {
+        animation: sweepBar 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+    </style>
+    <clipPath id="card-clip">
+      <rect x="8" y="8" width="864" height="194" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Studio Stage -->
+  <rect width="880" height="210" rx="24" fill="url(#bg-stage)"/>
+
+  <!-- Main Elevated Studio Card -->
+  <g clip-path="url(#card-clip)">
+    <rect x="8" y="8" width="864" height="194" rx="20" fill="url(#card-surface)"/>
+    <rect x="8" y="8" width="864" height="194" rx="20" fill="url(#lime-ambient)"/>
+    <!-- Subtle animated studio light sweep -->
+    <rect class="sheen-sweep" x="0" y="8" width="120" height="194" fill="#FFFFFF" fill-opacity="0.025" transform="skewX(-18)"/>
+  </g>
+  <rect x="8.5" y="8.5" width="863" height="193" rx="19.5" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <!-- Top 1px specular rim highlight -->
+  <line x1="28" y1="8.5" x2="852" y2="8.5" stroke="url(#top-sheen)" stroke-width="1"/>
+
+  <!-- Top Bar (Component Studio Style) -->
+  <g transform="translate(32, 34)">
+    <!-- Status Pill -->
+    <rect x="0" y="0" width="176" height="26" rx="13" fill="#23251F" stroke="#C4EC24" stroke-opacity="0.32" stroke-width="1"/>
+    <circle class="live-dot" cx="15" cy="13" r="3.5" fill="#C4EC24"/>
+    <text x="27" y="17" fill="#DDF57A" font-size="11.5" font-weight="600" class="mono">SYSTEMS &amp; AI AGENT</text>
+
+    <!-- Right Segmented Pill Switch (Visual Studio Aesthetic) -->
+    <g transform="translate(626, 0)">
+      <rect x="0" y="0" width="190" height="26" rx="13" fill="#141416" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      <rect x="3" y="3" width="90" height="20" rx="10" fill="#27272B"/>
+      <text x="48" y="16.5" text-anchor="middle" fill="#F5F5F7" font-size="11" font-weight="600" class="sans">Kernel</text>
+      <text x="140" y="16.5" text-anchor="middle" fill="#8E8E93" font-size="11" font-weight="500" class="sans">Runtime</text>
+    </g>
+  </g>
+
+  <!-- Primary Identity -->
+  <g transform="translate(32, 108)">
+    <text x="0" y="0" fill="#F8F8FA" font-size="36" font-weight="700" letter-spacing="-0.8" class="sans">HinataNova</text>
+    <text x="206" y="-2" fill="#C4EC24" font-size="18" font-weight="600" class="mono">/ studio</text>
+    <text x="0" y="28" fill="#9A9AA2" font-size="14" font-weight="400" class="sans">
+      Architecting capability-isolated microkernels in Rust &amp; autonomous AI Agent runtimes.
+    </text>
+  </g>
+
+  <!-- Bottom Action Pills -->
+  <g transform="translate(32, 156)">
+    <!-- Email Pill -->
+    <rect x="0" y="0" width="218" height="30" rx="15" fill="#141416" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <circle cx="16" cy="15" r="3" fill="#C4EC24"/>
+    <text x="27" y="19" fill="#E5E5EA" font-size="12" font-weight="500" class="mono">ethanpasu@gmail.com</text>
+
+    <!-- Focus Pill 1 -->
+    <rect x="230" y="0" width="128" height="30" rx="15" fill="#202024" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+    <text x="294" y="19" text-anchor="middle" fill="#B4B4BC" font-size="11.5" font-weight="500" class="sans">Microkernel · Rust</text>
+
+    <!-- Focus Pill 2 -->
+    <rect x="368" y="0" width="144" height="30" rx="15" fill="#202024" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+    <text x="440" y="19" text-anchor="middle" fill="#B4B4BC" font-size="11.5" font-weight="500" class="sans">Autonomous Agents</text>
+
+    <!-- Keycap Accent -->
+    <g transform="translate(734, 2)">
+      <rect x="0" y="0" width="26" height="26" rx="7" fill="#242428" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <text x="13" y="17" text-anchor="middle" fill="#D1D1D6" font-size="12" font-weight="600" class="sans">⌘</text>
+      <rect x="32" y="0" width="48" height="26" rx="7" fill="#C4EC24"/>
+      <text x="56" y="17" text-anchor="middle" fill="#111113" font-size="11.5" font-weight="700" class="mono">RUN</text>
+    </g>
+  </g>
+</svg>
