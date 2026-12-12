@@ -6,6 +6,8 @@
 
 <a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v16-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-v16-light.svg" /><img src="./assets/stack-v16-dark.svg" alt="Tech Stack" width="100%" /></picture></a>
 
+<!-- PINNED_START --><!-- PINNED_END -->
+
 <br />
 
 <sub>Interactive Portfolio: <a href="https://hinatanova.github.io">hinatanova.github.io</a></sub>
