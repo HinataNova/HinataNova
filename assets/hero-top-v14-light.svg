@@ -20,13 +20,13 @@
     </g>
     <g transform="translate(0, 68)">
       <circle cx="4" cy="0" r="3" fill="#FB923C"/>
-      <text x="16" y="4" fill="#111113" font-size="13" font-weight="600" class="sans">Systems &amp; Kernels</text>
-      <text x="156" y="4" fill="#52525B" font-size="12.5" font-weight="400" class="sans">— Zero-unsafe Rust &amp; C++ capability isolation</text>
+      <text x="16" y="4" fill="#111113" font-size="13" font-weight="600" class="sans">AI Microkernel</text>
+      <text x="156" y="4" fill="#52525B" font-size="12.5" font-weight="400" class="sans">— Zero-unsafe Rust microkernel built for AI Agents</text>
     </g>
     <g transform="translate(0, 98)">
       <circle cx="4" cy="0" r="3" fill="#0284C7"/>
       <text x="16" y="4" fill="#111113" font-size="13" font-weight="600" class="sans">Unreal Engine (UE)</text>
-      <text x="156" y="4" fill="#52525B" font-size="12.5" font-weight="400" class="sans">— Automated build, cooking &amp; packaging pipelines</text>
+      <text x="156" y="4" fill="#52525B" font-size="12.5" font-weight="400" class="sans">— UE C++ development, automated build &amp; packaging</text>
     </g>
     <g transform="translate(0, 128)">
       <circle cx="4" cy="0" r="3" fill="#34D399"/>
@@ -46,11 +46,11 @@
     </g>
     <g transform="translate(20, 88)">
       <text x="0" y="0" fill="#71717A" font-size="11" class="sans">Core</text>
-      <text x="238" y="0" text-anchor="end" fill="#111113" font-size="12" font-weight="600" class="sans">Rust · C++ · Python</text>
+      <text x="238" y="0" text-anchor="end" fill="#111113" font-size="12" font-weight="600" class="sans">Rust · Python · C++</text>
     </g>
     <g transform="translate(20, 118)">
       <text x="0" y="0" fill="#71717A" font-size="11" class="sans">Build</text>
-      <text x="238" y="0" text-anchor="end" fill="#111113" font-size="12" font-weight="600" class="sans">UE · Jenkins · Groovy</text>
+      <text x="238" y="0" text-anchor="end" fill="#111113" font-size="12" font-weight="600" class="sans">UE C++ · Jenkins · Groovy</text>
     </g>
     <g transform="translate(20, 146)">
       <text x="0" y="0" fill="#71717A" font-size="11" class="sans">Status</text>
