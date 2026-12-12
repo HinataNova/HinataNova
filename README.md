@@ -4,10 +4,10 @@
 
 <br />
 
-<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/folders-v18-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/folders-v18-light.svg" /><img src="./assets/folders-v18-dark.svg" alt="Featured Projects — Pole and Singularity" width="100%" /></picture></a>
+<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v16-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-v16-light.svg" /><img src="./assets/stack-v16-dark.svg" alt="Tech Stack" width="100%" /></picture></a>
 
 <br />
 
-<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v16-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-v16-light.svg" /><img src="./assets/stack-v16-dark.svg" alt="Tech Stack" width="100%" /></picture></a>
+<sub>Interactive Portfolio: <a href="https://hinatanova.github.io">hinatanova.github.io</a></sub>
 
 </div>
