@@ -62,8 +62,11 @@
     <circle class="live-dot" cx="14" cy="12" r="3.2" fill="#C4EC24"/>
     <text x="25" y="16" fill="#DDF57A" font-size="11" font-weight="600" class="mono">SYSTEMS &amp; AI AGENT</text>
 
-    <rect x="692" y="0" width="124" height="24" rx="12" fill="#141416" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-    <text x="754" y="15.5" text-anchor="middle" fill="#8E8E93" font-size="11" font-weight="500" class="mono">Rust · AI Infra</text>
+    <g transform="translate(598, 0)">
+      <rect x="0" y="0" width="218" height="24" rx="12" fill="#17261C" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1"/>
+      <circle class="live-dot" cx="14" cy="12" r="3.4" fill="#22C55E"/>
+      <text x="26" y="15.8" fill="#86EFAC" font-size="11" font-weight="600" class="mono">OPEN TO WORK · FULL-TIME</text>
+    </g>
   </g>
 
   <!-- Identity -->
