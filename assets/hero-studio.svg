@@ -1,91 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="880" height="186" role="img" aria-label="HinataNova — Systems &amp; AI Agent Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 228" width="880" height="228" role="img" aria-label="HinataNova — Systems &amp; AI Agent Architect">
   <defs>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
     <linearGradient id="bg-stage" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#141414"/>
-      <stop offset="100%" stop-color="#101012"/>
+      <stop offset="0%" stop-color="#111114"/>
+      <stop offset="100%" stop-color="#0B0B0D"/>
     </linearGradient>
-    <linearGradient id="card-surface" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1D1D21"/>
-      <stop offset="100%" stop-color="#161619"/>
+    <linearGradient id="topo-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#18181D"/>
+      <stop offset="100%" stop-color="#121216"/>
     </linearGradient>
     <linearGradient id="top-sheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.16"/>
-      <stop offset="70%" stop-color="#C4EC24" stop-opacity="0.22"/>
+      <stop offset="30%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#C4EC24" stop-opacity="0.32"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
     </linearGradient>
-    <radialGradient id="lime-ambient" cx="88%" cy="15%" r="45%">
-      <stop offset="0%" stop-color="#C4EC24" stop-opacity="0.10"/>
-      <stop offset="65%" stop-color="#C4EC24" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#C4EC24" stop-opacity="0"/>
+    <radialGradient id="ambient-glow" cx="76%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#C4EC24" stop-opacity="0.09"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <style>
       .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
       .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
       @keyframes pulseDot {
         0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.4; transform: scale(0.82); }
+        50% { opacity: 0.35; transform: scale(0.8); }
       }
-      @keyframes sweepBar {
-        0% { transform: translateX(-140px); opacity: 0; }
-        25% { opacity: 0.5; }
-        75% { opacity: 0.5; }
-        100% { transform: translateX(880px); opacity: 0; }
+      @keyframes flowDown1 {
+        0% { transform: translateY(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateY(20px); opacity: 0; }
+      }
+      @keyframes flowDown2 {
+        0% { transform: translateY(0px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateY(20px); opacity: 0; }
       }
       .live-dot {
         transform-box: fill-box;
         transform-origin: center;
-        animation: pulseDot 2.6s ease-in-out infinite;
+        animation: pulseDot 2.4s ease-in-out infinite;
       }
-      .sheen-sweep {
-        animation: sweepBar 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-      }
+      .sig1 { animation: flowDown1 2.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .sig2 { animation: flowDown2 2.2s cubic-bezier(0.4, 0, 0.2, 1) 1.1s infinite; }
     </style>
-    <clipPath id="card-clip">
-      <rect x="8" y="8" width="864" height="170" rx="20"/>
-    </clipPath>
   </defs>
 
-  <rect width="880" height="186" rx="24" fill="url(#bg-stage)"/>
+  <!-- Outer Precision Frame -->
+  <rect width="880" height="228" rx="22" fill="url(#bg-stage)"/>
+  <rect width="880" height="228" rx="22" fill="url(#dot-grid)"/>
+  <rect width="880" height="228" rx="22" fill="url(#ambient-glow)"/>
+  <rect x="0.5" y="0.5" width="879" height="227" rx="21.5" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <line x1="24" y1="0.5" x2="856" y2="0.5" stroke="url(#top-sheen)" stroke-width="1"/>
 
-  <g clip-path="url(#card-clip)">
-    <rect x="8" y="8" width="864" height="170" rx="20" fill="url(#card-surface)"/>
-    <rect x="8" y="8" width="864" height="170" rx="20" fill="url(#lime-ambient)"/>
-    <rect class="sheen-sweep" x="0" y="8" width="110" height="170" fill="#FFFFFF" fill-opacity="0.022" transform="skewX(-18)"/>
+  <!-- Corner Precision Crosshairs -->
+  <g stroke="rgba(255,255,255,0.18)" stroke-width="1">
+    <line x1="14" y1="18" x2="22" y2="18"/><line x1="18" y1="14" x2="18" y2="22"/>
+    <line x1="858" y1="18" x2="866" y2="18"/><line x1="862" y1="14" x2="862" y2="22"/>
+    <line x1="14" y1="210" x2="22" y2="210"/><line x1="18" y1="206" x2="18" y2="214"/>
+    <line x1="858" y1="210" x2="866" y2="210"/><line x1="862" y1="206" x2="862" y2="214"/>
   </g>
-  <rect x="8.5" y="8.5" width="863" height="169" rx="19.5" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
-  <line x1="28" y1="8.5" x2="852" y2="8.5" stroke="url(#top-sheen)" stroke-width="1"/>
 
-  <!-- Top Row -->
-  <g transform="translate(32, 30)">
-    <rect x="0" y="0" width="182" height="24" rx="12" fill="#23251F" stroke="#C4EC24" stroke-opacity="0.32" stroke-width="1"/>
-    <circle class="live-dot" cx="14" cy="12" r="3.2" fill="#C4EC24"/>
-    <text x="25" y="16" fill="#DDF57A" font-size="11" font-weight="600" class="mono">SYSTEMS &amp; AI AGENT</text>
+  <!-- ==================== LEFT COLUMN: IDENTITY & STATUS ==================== -->
+  <g transform="translate(34, 30)">
+    <!-- Open to Work Pill -->
+    <rect x="0" y="0" width="214" height="24" rx="12" fill="#132318" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1"/>
+    <circle class="live-dot" cx="14" cy="12" r="3.4" fill="#22C55E"/>
+    <text x="26" y="15.8" fill="#86EFAC" font-size="11" font-weight="600" class="mono">OPEN TO WORK · FULL-TIME</text>
 
-    <g transform="translate(598, 0)">
-      <rect x="0" y="0" width="218" height="24" rx="12" fill="#17261C" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1"/>
-      <circle class="live-dot" cx="14" cy="12" r="3.4" fill="#22C55E"/>
-      <text x="26" y="15.8" fill="#86EFAC" font-size="11" font-weight="600" class="mono">OPEN TO WORK · FULL-TIME</text>
+    <!-- Role Tag -->
+    <rect x="224" y="0" width="166" height="24" rx="12" fill="#1A1B16" stroke="#C4EC24" stroke-opacity="0.3" stroke-width="1"/>
+    <text x="307" y="15.8" text-anchor="middle" fill="#DDF57A" font-size="10.5" font-weight="600" class="mono">AI AGENT &amp; SYSTEMS</text>
+
+    <!-- Name -->
+    <text x="0" y="72" fill="#FAFAFC" font-size="38" font-weight="700" letter-spacing="-1.1" class="sans">HinataNova</text>
+
+    <!-- Bio -->
+    <text x="0" y="102" fill="#A1A1AA" font-size="13.5" font-weight="400" class="sans">
+      Architecting capability-isolated Rust microkernels
+    </text>
+    <text x="0" y="122" fill="#A1A1AA" font-size="13.5" font-weight="400" class="sans">
+      and autonomous AI Agent runtimes with strict invariants.
+    </text>
+
+    <!-- Bottom Spec Chips -->
+    <g transform="translate(0, 144)">
+      <rect x="0" y="0" width="136" height="26" rx="8" fill="#17171B" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+      <text x="68" y="16.5" text-anchor="middle" fill="#E4E4E7" font-size="11" font-weight="500" class="mono">forbid(unsafe)</text>
+
+      <rect x="146" y="0" width="134" height="26" rx="8" fill="#17171B" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+      <text x="213" y="16.5" text-anchor="middle" fill="#E4E4E7" font-size="11" font-weight="500" class="mono">Ring-Isolated</text>
+
+      <rect x="290" y="0" width="128" height="26" rx="8" fill="#17171B" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+      <text x="354" y="16.5" text-anchor="middle" fill="#E4E4E7" font-size="11" font-weight="500" class="mono">MCP · Evals</text>
     </g>
   </g>
 
-  <!-- Identity -->
-  <g transform="translate(32, 98)">
-    <text x="0" y="0" fill="#F8F8FA" font-size="34" font-weight="700" letter-spacing="-0.8" class="sans">HinataNova</text>
-    <text x="0" y="27" fill="#9A9AA2" font-size="14" font-weight="400" class="sans">
-      Building capability-isolated microkernels in Rust and autonomous AI Agent runtimes.
-    </text>
-  </g>
+  <!-- ==================== RIGHT COLUMN: LIVE ARCHITECTURE TOPOLOGY ==================== -->
+  <g transform="translate(494, 24)">
+    <rect width="352" height="180" rx="16" fill="url(#topo-card)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <!-- Card Header -->
+    <circle cx="16" cy="18" r="3" fill="#3F3F46"/>
+    <circle cx="27" cy="18" r="3" fill="#3F3F46"/>
+    <circle cx="38" cy="18" r="3" fill="#3F3F46"/>
+    <text x="336" y="21.5" text-anchor="end" fill="#71717A" font-size="10" font-weight="600" class="mono">ARCHITECTURE · LIVE</text>
+    <line x1="0" y1="32" x2="352" y2="32" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
 
-  <!-- Clean Engineering Tags (no duplicate email) -->
-  <g transform="translate(32, 138)">
-    <rect x="0" y="0" width="164" height="26" rx="13" fill="#141416" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-    <text x="82" y="16.5" text-anchor="middle" fill="#D4D4D8" font-size="11.5" font-weight="500" class="mono">Zero-Unsafe Rust</text>
+    <!-- Layer 1: Singularity (Upper Agent Layer) -->
+    <g transform="translate(18, 44)">
+      <rect width="316" height="32" rx="9" fill="#151C24" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+      <circle cx="14" cy="16" r="3.2" fill="#38BDF8"/>
+      <text x="26" y="20" fill="#F4F4F5" font-size="11.5" font-weight="600" class="mono">Singularity</text>
+      <text x="304" y="19.5" text-anchor="end" fill="#7DD3FC" font-size="10" font-weight="500" class="mono">RING 3 · AGENT</text>
+    </g>
 
-    <rect x="174" y="0" width="176" height="26" rx="13" fill="#141416" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-    <text x="262" y="16.5" text-anchor="middle" fill="#D4D4D8" font-size="11.5" font-weight="500" class="mono">Capability Sandboxing</text>
+    <!-- Connector 1 with animated signal pulse -->
+    <line x1="176" y1="76" x2="176" y2="96" stroke="rgba(255,255,255,0.16)" stroke-width="1" stroke-dasharray="2 2"/>
+    <circle class="sig1" cx="176" cy="76" r="2.6" fill="#38BDF8"/>
 
-    <rect x="360" y="0" width="162" height="26" rx="13" fill="#141416" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-    <text x="441" y="16.5" text-anchor="middle" fill="#D4D4D8" font-size="11.5" font-weight="500" class="mono">Agent Eval &amp; MCP</text>
+    <!-- Layer 2: Root Facade -->
+    <g transform="translate(56, 96)">
+      <rect width="240" height="22" rx="11" fill="#1C2014" stroke="#C4EC24" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="120" y="14.5" text-anchor="middle" fill="#DDF57A" font-size="10.5" font-weight="600" class="mono">pole::facade (stable boundary)</text>
+    </g>
+
+    <!-- Connector 2 with animated signal pulse -->
+    <line x1="176" y1="118" x2="176" y2="136" stroke="rgba(255,255,255,0.16)" stroke-width="1" stroke-dasharray="2 2"/>
+    <circle class="sig2" cx="176" cy="118" r="2.6" fill="#C4EC24"/>
+
+    <!-- Layer 3: Pole Microkernel (Bottom 3 crates) -->
+    <g transform="translate(18, 136)">
+      <rect x="0" y="0" width="98" height="30" rx="8" fill="#18181D" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+      <text x="49" y="19" text-anchor="middle" fill="#D4D4D8" font-size="11" font-weight="600" class="mono">abi</text>
+
+      <rect x="109" y="0" width="98" height="30" rx="8" fill="#1F2415" stroke="#C4EC24" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="158" y="19" text-anchor="middle" fill="#E6F990" font-size="11" font-weight="700" class="mono">kernel</text>
+
+      <rect x="218" y="0" width="98" height="30" rx="8" fill="#18181D" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+      <text x="267" y="19" text-anchor="middle" fill="#D4D4D8" font-size="11" font-weight="600" class="mono">utilities</text>
+    </g>
   </g>
 </svg>
