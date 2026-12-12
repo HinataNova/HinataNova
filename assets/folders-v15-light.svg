@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 278" width="880" height="278" role="img" aria-label="Featured Projects — Pole and Singularity">
+  <defs>
+    <linearGradient id="fb15-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4E4E7"/>
+      <stop offset="100%" stop-color="#D4D4D8"/>
+    </linearGradient>
+    <linearGradient id="pg15-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.70"/>
+      <stop offset="48%" stop-color="#F4F4F5" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#E4E4E7" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="sheen15-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.50"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sl-dark1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#32353E"/><stop offset="100%" stop-color="#191B20"/></linearGradient>
+    <linearGradient id="sl-olive" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3A4920"/><stop offset="100%" stop-color="#1B2210"/></linearGradient>
+    <linearGradient id="sl-bronze" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4A3A2B"/><stop offset="100%" stop-color="#211A14"/></linearGradient>
+    <linearGradient id="sl-lime-soft" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#B6DD2E"/><stop offset="100%" stop-color="#607B14"/></linearGradient>
+    <linearGradient id="sl-navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#213952"/><stop offset="100%" stop-color="#0F1A26"/></linearGradient>
+    <linearGradient id="sl-indigo" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#39305C"/><stop offset="100%" stop-color="#19142B"/></linearGradient>
+    <linearGradient id="sl-cyan-soft" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#32B0EC"/><stop offset="100%" stop-color="#0D5580"/></linearGradient>
+    <filter id="ds15-light" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="pc15">
+      <path d="M 18 58 L 72 58 C 82 58 86 69 102 69 C 118 69 122 58 132 58 L 186 58 Q 204 58 204 76 L 204 144 Q 204 162 186 162 L 18 162 Q 0 162 0 144 L 0 76 Q 0 58 18 58 Z"/>
+    </clipPath>
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
+
+      /* Expressive physical folder opening: front pocket tilts open + 4 cards spring high out in a fan */
+      @keyframes flapOpen {
+        0%, 14%, 100% { transform: scaleY(1) translateY(0px); }
+        36%, 64% { transform: scaleY(0.89) translateY(2px); }
+      }
+      @keyframes pop1 {
+        0%, 14%, 100% { transform: translate(0px, 6px) rotate(-6deg); }
+        36%, 64% { transform: translate(-26px, -32px) rotate(-20deg) scale(1.04); }
+      }
+      @keyframes pop2 {
+        0%, 14%, 100% { transform: translate(0px, 6px) rotate(-2deg); }
+        36%, 64% { transform: translate(-10px, -44px) rotate(-7deg) scale(1.06); }
+      }
+      @keyframes pop3 {
+        0%, 14%, 100% { transform: translate(0px, 6px) rotate(2deg); }
+        36%, 64% { transform: translate(11px, -42px) rotate(7deg) scale(1.06); }
+      }
+      @keyframes pop4 {
+        0%, 14%, 100% { transform: translate(0px, 6px) rotate(6deg); }
+        36%, 64% { transform: translate(27px, -30px) rotate(20deg) scale(1.04); }
+      }
+
+      .flapA { transform-box: fill-box; transform-origin: center bottom; animation: flapOpen 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) infinite; }
+      .a1 { transform-box: fill-box; transform-origin: center bottom; animation: pop1 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) infinite; }
+      .a2 { transform-box: fill-box; transform-origin: center bottom; animation: pop2 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) infinite; }
+      .a3 { transform-box: fill-box; transform-origin: center bottom; animation: pop3 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) infinite; }
+      .a4 { transform-box: fill-box; transform-origin: center bottom; animation: pop4 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) infinite; }
+
+      .flapB { transform-box: fill-box; transform-origin: center bottom; animation: flapOpen 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) 2.6s infinite; }
+      .b1 { transform-box: fill-box; transform-origin: center bottom; animation: pop1 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) 2.6s infinite; }
+      .b2 { transform-box: fill-box; transform-origin: center bottom; animation: pop2 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) 2.6s infinite; }
+      .b3 { transform-box: fill-box; transform-origin: center bottom; animation: pop3 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) 2.6s infinite; }
+      .b4 { transform-box: fill-box; transform-origin: center bottom; animation: pop4 5.2s cubic-bezier(0.34, 1.45, 0.64, 1) 2.6s infinite; }
+    </style>
+  </defs>
+
+  <rect width="880" height="278" rx="24" fill="#F6F6F5"/>
+  <text x="36" y="38" fill="#111113" font-size="14" font-weight="600" class="sans">Featured Projects</text>
+  <text x="844" y="38" text-anchor="end" fill="#71717A" font-size="11.5" font-weight="500" class="mono">Singularity → pole::facade → Pole</text>
+
+  <!-- Pole (extra vertical headroom y=84 so cards leap cleanly out of the pocket!) -->
+  <g transform="translate(46, 84)">
+    <path d="M 16 0 L 70 0 Q 82 0 88 9 L 94 17 L 188 17 Q 204 17 204 33 L 204 144 Q 204 162 186 162 L 18 162 Q 0 162 0 144 L 0 16 Q 0 0 16 0 Z" fill="url(#fb15-light)"/>
+    <g filter="url(#ds15-light)">
+      <g class="a1"><rect x="18" y="36" width="68" height="76" rx="10" fill="url(#sl-dark1)"/><text x="28" y="57" fill="#E4E4E7" font-size="9.5" font-weight="700" class="mono">abi</text></g>
+      <g class="a4"><rect x="118" y="36" width="68" height="76" rx="10" fill="url(#sl-bronze)"/><text x="176" y="57" text-anchor="end" fill="#FDE68A" font-size="9.5" font-weight="700" class="mono">utils</text></g>
+      <g class="a2"><rect x="48" y="30" width="70" height="80" rx="10" fill="url(#sl-olive)"/><text x="60" y="53" fill="#DDF57A" font-size="9.5" font-weight="700" class="mono">ring0</text></g>
+      <g class="a3"><rect x="86" y="28" width="72" height="82" rx="10" fill="url(#sl-lime-soft)"/><circle cx="122" cy="54" r="13" fill="rgba(17,17,19,0.22)"/><circle cx="122" cy="54" r="4" fill="#111113"/><text x="122" y="84" text-anchor="middle" fill="#111113" font-size="9.5" font-weight="800" class="mono">kernel</text></g>
+    </g>
+    <g class="flapA">
+      <path d="M 18 58 L 72 58 C 82 58 86 69 102 69 C 118 69 122 58 132 58 L 186 58 Q 204 58 204 76 L 204 144 Q 204 162 186 162 L 18 162 Q 0 162 0 144 L 0 76 Q 0 58 18 58 Z" fill="url(#pg15-light)"/>
+      <rect x="0" y="58" width="204" height="104" fill="url(#sheen15-light)" clip-path="url(#pc15)"/>
+      <circle cx="18" cy="144" r="3.5" fill="#84CC16"/>
+      <text x="188" y="147" text-anchor="end" fill="rgba(0,0,0,0.22)" font-size="9.5" font-weight="700" class="mono">CORE</text>
+    </g>
+
+    <g transform="translate(230, 32)">
+      <text x="0" y="16" fill="#111113" font-size="22" font-weight="700" letter-spacing="-0.5" class="sans">Pole</text>
+      <text x="0" y="40" fill="#52525B" font-size="13" font-weight="500" class="sans">Microkernel for AI Agents</text>
+      <text x="0" y="68" fill="#71717A" font-size="11.5" font-weight="500" class="mono">abi · kernel · utilities</text>
+      <text x="0" y="90" fill="#71717A" font-size="11.5" font-weight="500" class="mono">Zero-Unsafe Rust · AGPL-3.0</text>
+    </g>
+  </g>
+
+  <!-- Singularity -->
+  <g transform="translate(470, 84)">
+    <path d="M 16 0 L 70 0 Q 82 0 88 9 L 94 17 L 188 17 Q 204 17 204 33 L 204 144 Q 204 162 186 162 L 18 162 Q 0 162 0 144 L 0 16 Q 0 0 16 0 Z" fill="url(#fb15-light)"/>
+    <g filter="url(#ds15-light)">
+      <g class="b1"><rect x="18" y="36" width="68" height="76" rx="10" fill="url(#sl-dark1)"/><text x="28" y="57" fill="#E4E4E7" font-size="9.5" font-weight="700" class="mono">llm</text></g>
+      <g class="b4"><rect x="118" y="36" width="68" height="76" rx="10" fill="url(#sl-indigo)"/><text x="176" y="57" text-anchor="end" fill="#DDD6FE" font-size="9.5" font-weight="700" class="mono">mcp</text></g>
+      <g class="b2"><rect x="48" y="30" width="70" height="80" rx="10" fill="url(#sl-navy)"/><text x="58" y="53" fill="#BAE6FD" font-size="9.5" font-weight="700" class="mono">router</text></g>
+      <g class="b3"><rect x="86" y="28" width="72" height="82" rx="10" fill="url(#sl-cyan-soft)"/><circle cx="122" cy="54" r="13" fill="rgba(11,17,32,0.22)"/><circle cx="122" cy="54" r="4" fill="#E0F2FE"/><text x="122" y="84" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800" class="mono">harness</text></g>
+    </g>
+    <g class="flapB">
+      <path d="M 18 58 L 72 58 C 82 58 86 69 102 69 C 118 69 122 58 132 58 L 186 58 Q 204 58 204 76 L 204 144 Q 204 162 186 162 L 18 162 Q 0 162 0 144 L 0 76 Q 0 58 18 58 Z" fill="url(#pg15-light)"/>
+      <rect x="0" y="58" width="204" height="104" fill="url(#sheen15-light)" clip-path="url(#pc15)"/>
+      <circle cx="18" cy="144" r="3.5" fill="#0284C7"/>
+      <text x="188" y="147" text-anchor="end" fill="rgba(0,0,0,0.22)" font-size="9.5" font-weight="700" class="mono">HARNESS</text>
+    </g>
+
+    <g transform="translate(230, 32)">
+      <text x="0" y="16" fill="#111113" font-size="22" font-weight="700" letter-spacing="-0.5" class="sans">Singularity</text>
+      <text x="0" y="40" fill="#52525B" font-size="13" font-weight="500" class="sans">AI Agent Harness</text>
+      <text x="0" y="68" fill="#71717A" font-size="11.5" font-weight="500" class="mono">harness · router · mcp</text>
+      <text x="0" y="90" fill="#71717A" font-size="11.5" font-weight="500" class="mono">Built on Pole Facade</text>
+    </g>
+  </g>
+</svg>
