@@ -10,6 +10,12 @@
 
 <br />
 
-<sub>Interactive Portfolio: <a href="https://hinatanova.github.io">hinatanova.github.io</a></sub>
+<a href="https://hinatanova.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-btn-v19-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-btn-v19-light.svg" />
+    <img src="./assets/portfolio-btn-v19-dark.svg" alt="Interactive Site — hinatanova.github.io" height="42" />
+  </picture>
+</a>
 
 </div>
