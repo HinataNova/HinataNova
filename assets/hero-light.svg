@@ -30,7 +30,7 @@
     <text x="26" y="15.8" fill="#15803D" font-size="11" font-weight="600" class="mono">OPEN TO WORK · FULL-TIME</text>
 
     <text x="0" y="76" fill="#111113" font-size="38" font-weight="700" letter-spacing="-1.1" class="sans">HinataNova</text>
-    <text x="0" y="106" fill="#52525B" font-size="14.5" font-weight="500" class="sans">AI Agent · Systems · Build &amp; CI/CD Engineer</text>
+    <text x="0" y="106" fill="#52525B" font-size="14.5" font-weight="500" class="sans">AI Agent Harness · Systems · Build &amp; CI/CD</text>
     <text x="0" y="132" fill="#71717A" font-size="12.5" font-weight="400" class="sans">专注 AI Agent 架构设计与落地、Rust/C++ 系统工程，</text>
     <text x="0" y="152" fill="#71717A" font-size="12.5" font-weight="400" class="sans">具备 Unreal Engine (UE) 构建体系与 Jenkins 自动化流水线经验。</text>
   </g>
