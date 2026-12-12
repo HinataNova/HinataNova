@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 68" width="200" height="68" role="img" aria-label="Contact Me">
+  <defs>
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    </style>
+  </defs>
+  <path d="M 0 0 H 200 V 44 Q 200 68 176 68 H 0 Z" fill="#18181B"/>
+  <g transform="translate(22, 10)">
+    <rect width="142" height="40" rx="20" fill="#FAFAFA"/>
+    <text x="71" y="24.5" text-anchor="middle" fill="#111113" font-size="13" font-weight="600" class="sans">✉ Contact Me</text>
+  </g>
+</svg>
