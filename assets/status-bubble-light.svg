@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 48" width="430" height="48" role="img" aria-label="Open to Work — ethanpasu@gmail.com">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 48" width="436" height="48" role="img" aria-label="Open to Work — ethanpasu@gmail.com">
   <defs>
     <style>
-      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
       .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
       @keyframes dp { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
       .p { animation: dp 2.4s ease-in-out infinite; }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="429" height="47" rx="23.5" fill="#FFFFFF" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
-  <!-- Inner Open to Work badge -->
-  <rect x="10" y="10" width="142" height="28" rx="14" fill="#ECFDF5" stroke="rgba(22,163,74,0.35)" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="435" height="47" rx="23.5" fill="#FFFFFF" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+  <rect x="10" y="10" width="146" height="28" rx="14" fill="#ECFDF5" stroke="rgba(22,163,74,0.35)" stroke-width="1"/>
   <circle class="p" cx="24" cy="24" r="3.6" fill="#16A34A"/>
-  <text x="36" y="28" fill="#15803D" font-size="12" font-weight="600" class="sans">求职中 · Open</text>
-  <line x1="168" y1="14" x2="168" y2="34" stroke="rgba(0,0,0,0.09)" stroke-width="1"/>
-  <text x="184" y="28.5" fill="#111113" font-size="13" font-weight="500" class="mono">ethanpasu@gmail.com</text>
+  <text x="36" y="28" fill="#15803D" font-size="11.5" font-weight="600" class="mono">Open to Work</text>
+  <line x1="172" y1="14" x2="172" y2="34" stroke="rgba(0,0,0,0.09)" stroke-width="1"/>
+  <text x="188" y="28.5" fill="#111113" font-size="13" font-weight="500" class="mono">ethanpasu@gmail.com</text>
 </svg>

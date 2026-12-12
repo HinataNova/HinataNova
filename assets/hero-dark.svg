@@ -12,7 +12,7 @@
       <stop offset="100%" stop-color="#141418"/>
     </linearGradient>
     <style>
-      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
       .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
     </style>
   </defs>
@@ -21,39 +21,39 @@
   <rect width="880" height="198" rx="20" fill="url(#dg-dark)"/>
   <rect x="0.5" y="0.5" width="879" height="197" rx="19.5" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
 
-  <!-- Left: Clean Name + Self-Introduction (No Open-To-Work pill above name) -->
-  <g transform="translate(34, 48)">
+  <!-- Left: Clean Name + English Self-Intro -->
+  <g transform="translate(34, 46)">
     <text x="0" y="24" fill="#FAFAFC" font-size="40" font-weight="700" letter-spacing="-1.2" class="sans">HinataNova</text>
-    <text x="0" y="56" fill="#A1A1AA" font-size="14.5" font-weight="600" class="sans">AI Agent Harness · Systems · Build &amp; CI/CD</text>
-    <text x="0" y="88" fill="#71717A" font-size="13" font-weight="400" class="sans">专注 AI Agent 架构设计与底层通用内核开发，</text>
-    <text x="0" y="110" fill="#71717A" font-size="13" font-weight="400" class="sans">擅长 Rust / C++ 系统、UE 构建与 Jenkins 自动化流水线。</text>
+    <text x="0" y="54" fill="#A1A1AA" font-size="14.5" font-weight="600" class="sans">AI Agent Harness · Systems · Build &amp; CI/CD</text>
+    <text x="0" y="86" fill="#71717A" font-size="12.5" font-weight="400" class="sans">Designing AI Agent harnesses and microkernels in Rust,</text>
+    <text x="0" y="106" fill="#71717A" font-size="12.5" font-weight="400" class="sans">with Unreal Engine (UE) build &amp; Jenkins CI/CD expertise.</text>
   </g>
 
-  <!-- Right: Core Strengths Card -->
-  <g transform="translate(476, 18)">
-    <rect width="372" height="162" rx="14" fill="url(#tc-dark)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <!-- Right: Core Strengths Card (Pure English) -->
+  <g transform="translate(468, 18)">
+    <rect width="380" height="162" rx="14" fill="url(#tc-dark)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
     <text x="18" y="26" fill="#71717A" font-size="10.5" font-weight="600" class="mono">ABOUT · CORE STRENGTHS</text>
-    <line x1="18" y1="36" x2="354" y2="36" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <line x1="18" y1="36" x2="362" y2="36" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
 
     <g transform="translate(18, 54)">
       <circle cx="5" cy="4" r="3.2" fill="#C4EC24"/>
-      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">AI Agent 架构与开发</text>
-      <text x="150" y="8" fill="#71717A" font-size="11" class="mono">Harness · MCP · Eval</text>
+      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">AI Agent Design</text>
+      <text x="344" y="8" text-anchor="end" fill="#71717A" font-size="11" class="mono">Harness · MCP · Eval</text>
     </g>
     <g transform="translate(18, 83)">
       <circle cx="5" cy="4" r="3.2" fill="#FB923C"/>
-      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">Rust / C++ 底层系统</text>
-      <text x="150" y="8" fill="#71717A" font-size="11" class="mono">Microkernel · Sandbox</text>
+      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">Rust / C++ Core</text>
+      <text x="344" y="8" text-anchor="end" fill="#71717A" font-size="11" class="mono">Microkernel · Sandbox</text>
     </g>
     <g transform="translate(18, 112)">
       <circle cx="5" cy="4" r="3.2" fill="#38BDF8"/>
-      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">UE 引擎构建工程</text>
-      <text x="150" y="8" fill="#71717A" font-size="11" class="mono">Unreal Engine Build</text>
+      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">Unreal Engine</text>
+      <text x="344" y="8" text-anchor="end" fill="#71717A" font-size="11" class="mono">UE Build &amp; Automation</text>
     </g>
     <g transform="translate(18, 141)">
       <circle cx="5" cy="4" r="3.2" fill="#34D399"/>
-      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">CI/CD 自动化交付</text>
-      <text x="150" y="8" fill="#71717A" font-size="11" class="mono">Jenkins · Groovy · Docker</text>
+      <text x="18" y="8" fill="#FAFAFC" font-size="12.5" font-weight="600" class="sans">CI/CD Delivery</text>
+      <text x="344" y="8" text-anchor="end" fill="#71717A" font-size="11" class="mono">Jenkins · Groovy · Docker</text>
     </g>
   </g>
 </svg>
