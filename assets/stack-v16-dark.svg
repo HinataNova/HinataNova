@@ -10,8 +10,8 @@
 
   <!-- Header (Storage Meter style) -->
   <text x="36" y="42" fill="#71717A" font-size="13" font-weight="500" class="sans">Tech Stack</text>
-  <text x="36" y="70" fill="#FAFAFA" font-size="24" font-weight="700" letter-spacing="-0.6" class="sans">9 Core Technologies</text>
-  <text x="844" y="68" text-anchor="end" fill="#71717A" font-size="12.5" font-weight="500" class="sans">4 Engineering Domains</text>
+  <text x="36" y="70" fill="#FAFAFA" font-size="24" font-weight="700" letter-spacing="-0.6" class="sans">Skills &amp; Stack</text>
+  <text x="844" y="68" text-anchor="end" fill="#71717A" font-size="12.5" font-weight="500" class="sans">AI · Languages · UE · DevOps</text>
 
   <!-- Signature Multi-Segment Rounded Bar (Zero borders, pure Apple/allan.xin Storage Meter feel) -->
   <g transform="translate(36, 90)">
@@ -26,25 +26,25 @@
     <!-- Row 1 Left: AI Agent & Python -->
     <rect x="0" y="0" width="390" height="32" rx="10" fill="#222226"/>
     <circle cx="16" cy="16" r="4.5" fill="#C4EC24"/>
-    <text x="30" y="20" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">AI Agent · Python</text>
-    <text x="374" y="20" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">Harness &amp; Evals</text>
+    <text x="30" y="20" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">AI Agent</text>
+    <text x="374" y="20" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">Harness · Kernel · MCP</text>
 
     <!-- Row 1 Right: Rust & C++ -->
     <rect x="418" y="0" width="390" height="32" rx="10" fill="#222226"/>
     <circle cx="434" cy="16" r="4.5" fill="#FB923C"/>
-    <text x="448" y="20" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">Rust</text>
-    <text x="792" y="20" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">AI Microkernel</text>
+    <text x="448" y="20" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">Languages</text>
+    <text x="792" y="20" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">Rust · Python · C++ (UE) · Groovy</text>
 
     <!-- Row 2 Left: Unreal Engine -->
     <rect x="0" y="42" width="390" height="32" rx="10" fill="#222226"/>
     <circle cx="16" cy="58" r="4.5" fill="#38BDF8"/>
-    <text x="30" y="62" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">Unreal Engine · C++</text>
-    <text x="374" y="62" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">UE C++ &amp; Build</text>
+    <text x="30" y="62" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">Unreal Engine</text>
+    <text x="374" y="62" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">UE C++ · Build &amp; Packaging</text>
 
     <!-- Row 2 Right: Jenkins, Groovy, Docker, Git -->
     <rect x="418" y="42" width="390" height="32" rx="10" fill="#222226"/>
     <circle cx="434" cy="58" r="4.5" fill="#34D399"/>
-    <text x="448" y="62" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">Jenkins · Groovy · Docker · Git</text>
-    <text x="792" y="62" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">CI/CD</text>
+    <text x="448" y="62" fill="#FAFAFA" font-size="13" font-weight="600" class="sans">CI/CD &amp; DevOps</text>
+    <text x="792" y="62" text-anchor="end" fill="#71717A" font-size="11.5" class="mono">Jenkins · Docker · Git</text>
   </g>
 </svg>

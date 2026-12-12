@@ -8,6 +8,6 @@
 
 <br />
 
-<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v14-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-v14-light.svg" /><img src="./assets/stack-v14-dark.svg" alt="Tech Stack" width="100%" /></picture></a>
+<a href="#_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v16-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/stack-v16-light.svg" /><img src="./assets/stack-v16-dark.svg" alt="Tech Stack" width="100%" /></picture></a>
 
 </div>
