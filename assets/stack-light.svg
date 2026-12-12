@@ -1,54 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 106" width="880" height="106" role="img" aria-label="Tech Stack — AI Agent, Rust, Python, C++, Groovy, Docker, Git">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="880" height="148" role="img" aria-label="Tech Stack — AI Agent, Rust, Python, C++, Unreal Engine, Jenkins, Groovy, Docker, Git">
   <defs>
     <linearGradient id="bgs-light" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#F6F6F5"/>
       <stop offset="100%" stop-color="#EFEFEE"/>
     </linearGradient>
     <style>
-      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
       .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
     </style>
   </defs>
 
-  <rect width="880" height="106" rx="18" fill="url(#bgs-light)"/>
-  <rect x="0.5" y="0.5" width="879" height="105" rx="17.5" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+  <rect width="880" height="148" rx="18" fill="url(#bgs-light)"/>
+  <rect x="0.5" y="0.5" width="879" height="147" rx="17.5" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
 
-  <text x="28" y="30" fill="#111113" font-size="13" font-weight="600" class="sans">Stack</text>
-  <text x="852" y="30" text-anchor="end" fill="#71717A" font-size="11" font-weight="500" class="mono">PRIMARY → TOOLCHAIN</text>
+  <text x="28" y="30" fill="#111113" font-size="13" font-weight="600" class="sans">Tech Stack</text>
+  <text x="852" y="30" text-anchor="end" fill="#71717A" font-size="11" font-weight="500" class="mono">AI · SYSTEMS · BUILD &amp; CI/CD</text>
 
-  <!-- 7 High-Signal Pills with clear visual hierarchy -->
+  <!-- Row 1: Primary Focus (Highlighted) -->
   <g transform="translate(28, 46)">
-    <!-- Primary 3 (Highlighted) -->
-    <rect x="0" y="0" width="128" height="38" rx="11" fill="#141416" stroke="#141416" stroke-width="1"/>
-    <circle cx="18" cy="19" r="3.8" fill="#84CC16"/>
-    <text x="31" y="23.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">AI Agent</text>
+    <rect x="0" y="0" width="150" height="36" rx="10" fill="#141416" stroke="#141416" stroke-width="1"/>
+    <circle cx="18" cy="18" r="3.8" fill="#84CC16"/>
+    <text x="31" y="22.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">AI Agent</text>
 
-    <rect x="138" y="0" width="104" height="38" rx="11" fill="#141416" stroke="#141416" stroke-width="1"/>
-    <circle cx="156" cy="19" r="3.8" fill="#FB923C"/>
-    <text x="169" y="23.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">Rust</text>
+    <rect x="160" y="0" width="118" height="36" rx="10" fill="#141416" stroke="#141416" stroke-width="1"/>
+    <circle cx="178" cy="18" r="3.8" fill="#FB923C"/>
+    <text x="191" y="22.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">Rust</text>
 
-    <rect x="252" y="0" width="118" height="38" rx="11" fill="#141416" stroke="#141416" stroke-width="1"/>
-    <circle cx="270" cy="19" r="3.8" fill="#38BDF8"/>
-    <text x="283" y="23.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">Python</text>
+    <rect x="288" y="0" width="132" height="36" rx="10" fill="#141416" stroke="#141416" stroke-width="1"/>
+    <circle cx="306" cy="18" r="3.8" fill="#38BDF8"/>
+    <text x="319" y="22.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">Python</text>
 
-    <!-- Subtle Vertical Divider -->
-    <line x1="386" y1="7" x2="386" y2="31" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
+    <rect x="430" y="0" width="112" height="36" rx="10" fill="#141416" stroke="#141416" stroke-width="1"/>
+    <circle cx="448" cy="18" r="3.8" fill="#A78BFA"/>
+    <text x="461" y="22.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">C++</text>
 
-    <!-- Core Engineering 4 -->
-    <rect x="402" y="0" width="96" height="38" rx="11" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
-    <circle cx="420" cy="19" r="3.4" fill="#A78BFA"/>
-    <text x="433" y="23.5" fill="#111113" font-size="13" font-weight="600" class="sans">C++</text>
+    <rect x="552" y="0" width="272" height="36" rx="10" fill="#141416" stroke="#141416" stroke-width="1"/>
+    <circle cx="570" cy="18" r="3.8" fill="#F472B6"/>
+    <text x="583" y="22.5" fill="#DDF57A" font-size="13.5" font-weight="700" class="sans">Unreal Engine (UE) Build</text>
+  </g>
 
-    <rect x="508" y="0" width="110" height="38" rx="11" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
-    <circle cx="526" cy="19" r="3.4" fill="#34D399"/>
-    <text x="539" y="23.5" fill="#111113" font-size="13" font-weight="600" class="sans">Groovy</text>
+  <!-- Row 2: Build, CI/CD & Infra -->
+  <g transform="translate(28, 92)">
+    <rect x="0" y="0" width="198" height="36" rx="10" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
+    <circle cx="18" cy="18" r="3.4" fill="#EF4444"/>
+    <text x="31" y="22.5" fill="#111113" font-size="13" font-weight="600" class="sans">Jenkins CI/CD</text>
 
-    <rect x="628" y="0" width="110" height="38" rx="11" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
-    <circle cx="646" cy="19" r="3.4" fill="#38BDF8"/>
-    <text x="659" y="23.5" fill="#111113" font-size="13" font-weight="600" class="sans">Docker</text>
+    <rect x="208" y="0" width="198" height="36" rx="10" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
+    <circle cx="226" cy="18" r="3.4" fill="#34D399"/>
+    <text x="239" y="22.5" fill="#111113" font-size="13" font-weight="600" class="sans">Groovy Pipelines</text>
 
-    <rect x="748" y="0" width="76" height="38" rx="11" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
-    <circle cx="766" cy="19" r="3.4" fill="#F97316"/>
-    <text x="779" y="23.5" fill="#111113" font-size="13" font-weight="600" class="sans">Git</text>
+    <rect x="416" y="0" width="198" height="36" rx="10" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
+    <circle cx="434" cy="18" r="3.4" fill="#38BDF8"/>
+    <text x="447" y="22.5" fill="#111113" font-size="13" font-weight="600" class="sans">Docker</text>
+
+    <rect x="624" y="0" width="200" height="36" rx="10" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
+    <circle cx="642" cy="18" r="3.4" fill="#F97316"/>
+    <text x="655" y="22.5" fill="#111113" font-size="13" font-weight="600" class="sans">Git</text>
   </g>
 </svg>

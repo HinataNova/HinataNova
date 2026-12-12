@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="Featured Projects — Pole, Singularity, SingularityBench">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 314" width="880" height="314" role="img" aria-label="Featured Projects — Pole, Singularity, SingularityBench">
   <defs>
     <pattern id="dgf-light" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="0.8" fill="#000000" fill-opacity="0.06"/>
@@ -31,7 +31,7 @@
       <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.14"/>
     </filter>
     <style>
-      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
       .mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace; }
       @keyframes fanL { 0%, 14%, 100% { transform: translate(0px, 0px) rotate(-4deg); } 38%, 62% { transform: translate(-12px, -18px) rotate(-10deg); } }
       @keyframes fanC { 0%, 14%, 100% { transform: translate(0px, 0px) rotate(0deg); } 38%, 62% { transform: translate(0px, -23px) rotate(1deg); } }
@@ -48,11 +48,11 @@
     </style>
   </defs>
 
-  <rect width="880" height="264" rx="20" fill="url(#bgf-light)"/>
-  <rect width="880" height="264" rx="20" fill="url(#dgf-light)"/>
-  <rect x="0.5" y="0.5" width="879" height="263" rx="19.5" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+  <rect width="880" height="314" rx="20" fill="url(#bgf-light)"/>
+  <rect width="880" height="314" rx="20" fill="url(#dgf-light)"/>
+  <rect x="0.5" y="0.5" width="879" height="313" rx="19.5" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
 
-  <text x="28" y="30" fill="#111113" font-size="13" font-weight="600" class="sans">Projects</text>
+  <text x="28" y="30" fill="#111113" font-size="13" font-weight="600" class="sans">Featured Projects</text>
   <text x="852" y="30" text-anchor="end" fill="#71717A" font-size="11" font-weight="500" class="mono">AGPL-3.0</text>
 
   <!-- Folder 1: Pole -->
@@ -98,5 +98,17 @@
     <circle cx="20" cy="142" r="3.8" fill="#10B981"/>
     <text x="2" y="185" fill="#111113" font-size="14.5" font-weight="700" class="sans">SingularityBench</text>
     <text x="2" y="202" fill="#52525B" font-size="11.5" font-weight="400" class="sans">Agent Evals</text>
+  </g>
+
+  <!-- Compact Architecture Strip at Bottom of Projects -->
+  <g transform="translate(28, 268)">
+    <rect width="824" height="30" rx="9" fill="#FFFFFF" stroke="rgba(0,0,0,0.10)" stroke-width="1"/>
+    <text x="16" y="19" fill="#71717A" font-size="10.5" font-weight="600" class="mono">ARCHITECTURE</text>
+    <text x="128" y="19" fill="#0369A1" font-size="11.5" font-weight="600" class="mono">Singularity</text>
+    <text x="218" y="19" fill="#71717A" font-size="11.5" class="mono">→</text>
+    <text x="240" y="19" fill="#3F6212" font-size="11.5" font-weight="600" class="mono">pole::facade</text>
+    <text x="338" y="19" fill="#71717A" font-size="11.5" class="mono">→</text>
+    <text x="360" y="19" fill="#111113" font-size="11.5" font-weight="600" class="mono">Pole (abi · kernel · utilities)</text>
+    <text x="808" y="19" text-anchor="end" fill="#71717A" font-size="10.5" class="mono">Evaluated by SingularityBench</text>
   </g>
 </svg>
